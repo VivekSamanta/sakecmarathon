@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+    --color-1: #cb8744;
+    --color-2: #ebba88;
+    --color-3: #FF776F;
+    --color-4: #7ADB78;
+    --color-5: #dfdde9;
+    --color-6: #f09b46;
+    --color-stroke-1: #26242C;
+    --color-n-1: #0d0d0e;
+    --color-n-2: #CAC6DD;
+    --color-n-3: #ADA8C3;
+    --color-n-4: #757185;
+    --color-n-5: #3F3A52;
+    --color-n-6: #ebba88;
+    --color-n-7: #cb8744;
+    --color-n-8: #f3f4f7;
+    --color-n-9: #474060;
+    --color-n-10: #43435C;
+    --color-n-11: #f09b46;
+    --color-n-12: #2E2A41;
+    --color-n-13: #6C7275;
+    --font-sans: [var(--font-sora), ...fontFamily.sans];
+    --font-code: var(--font-code);
+    --font-grotesk: var(--font-grotesk);
+    --font-poppins: var(--font-poppins);
+    --spacing-tagline: .15em;
+    --spacing-0-25: 0.0625rem;
+    --spacing-7-5: 1.875rem;
+    --spacing-15: 3.75rem;
+    --default-transition-duration: 200ms;
+    --default-transition-timing-function: linear;
+    --breakpoint-3xl: 1280px;
+}
+
+@layer base {
+    body {
+        @apply font-sans bg-n-8 text-n-1 text-base;
+    }
+
+    h1 {
+        @apply font-semibold text-[2.5rem] leading-[3.25rem] md:text-[2.75rem] md:leading-[3.75rem] lg:text-[3.25rem] lg:leading-[4.0625rem] xl:text-[3.75rem] xl:leading-[4.5rem];
+    }
+
+    h2 {
+        @apply text-[1.75rem] leading-[2.5rem] md:text-[2rem] md:leading-[2.5rem] lg:text-[2.5rem] lg:leading-[3.5rem] xl:text-[3rem] xl:leading-tight;
+    }
+
+    h3 {
+        @apply text-[2rem] leading-normal md:text-[2.5rem];
+    }
+
+    h4 {
+        @apply text-[2rem] leading-normal;
+    }
+
+    h5 {
+        @apply text-2xl leading-normal;
+    }
+
+    h6 {
+        @apply text-1 text-2 text-3 text-4 text-5 text-6 text-n-1 text-n-2 text-n-3 text-n-4 text-n-5 text-n-6 text-n-7 text-n-8 text-n-9 text-n-10 text-n-11 text-n-12 text-n-13;
+    }
+}
+
+@layer components {
+    .container {
+        @apply max-w-[77.5rem] mx-auto px-5 md:px-10 lg:px-15 xl:max-w-[87.5rem];
+    }
+
+    .body-1 {
+        @apply text-[0.875rem] leading-[1.5rem] md:text-[1rem] md:leading-[1.75rem] lg:text-[1.25rem] lg:leading-8;
+    }
+
+    .body-2 {
+        @apply font-light text-[0.875rem] leading-6 md:text-base;
+    }
+
+    .caption {
+        @apply text-sm;
+    }
+
+    .tagline {
+        @apply font-grotesk font-semibold text-lg uppercase;
+    }
+
+    .quote {
+        @apply font-code text-lg leading-normal;
+    }
+
+    .button {
+        @apply font-code text-xs font-bold uppercase tracking-wider;
+    }
+}
+
+@layer utilities {
+    .tap-highlight-color {
+        -webkit-tap-highlight-color: "rgba(0, 0, 0, 0)";
+    }
+}
+
+:root {
+    --font-sora: "Sora", sans-serif;
+    --font-code: "Source Code Pro", monospace;
+    --font-grotesk: "Space Grotesk", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+}
+
+* {
+    scroll-behavior: smooth;
+}
+
+.rotate-45 {
+    @apply rotate-[45deg];
+}
+
+.rotate-90 {
+    @apply rotate-[90deg];
+}
+
+.rotate-135 {
+    @apply rotate-[135deg];
+}
+
+.rotate-180 {
+    @apply rotate-[180deg];
+}
+
+.rotate-225 {
+    @apply rotate-[225deg];
+}
+
+.rotate-270 {
+    @apply rotate-[270deg];
+}
+
+.rotate-315 {
+    @apply rotate-[315deg];
+}
+
+.rotate-360 {
+    @apply rotate-[360deg];
+}
+
+.-rotate-45 {
+    @apply rotate-[-45deg];
+}
+
+.-rotate-90 {
+    @apply rotate-[-90deg];
+}
+
+.-rotate-135 {
+    @apply rotate-[-135deg];
+}
+
+.-rotate-180 {
+    @apply rotate-[-180deg];
+}
+
+.-rotate-225 {
+    @apply rotate-[-225deg];
+}
+
+.-rotate-270 {
+    @apply rotate-[-270deg];
+}
+
+.-rotate-315 {
+    @apply rotate-[-315deg];
+}
+
+.-rotate-360 {
+    @apply rotate-[-360deg];
+}
+
+.hidden-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.hidden-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
